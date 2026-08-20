@@ -1,0 +1,34 @@
+# Python environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Secrets & Environment Variables
+.env
+.env.*
+*.key
+*.pem
+
+# Large model weights & heavy runs
+*.pt
+*.onnx
+*.engine
+*.tflite
+weights/
+runs/
+data/
+datasets/
+
+# Video inference outputs (large binaries)
+*.mp4
+*.avi
+*.mov
+
+# OS files
+.DS_Store
+Thumbs.db
